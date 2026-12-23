@@ -1,0 +1,22 @@
+{
+ "targets": {"kcal": [1890, 1910], "protein": [145, 158], "fat": [52, 64], "fibre_min": 28, "carb_minus_half_fibre": [170, 205], "fibre_max": 45},
+ "order": ["Breakfast", "Lunch", "Snack", "Dinner"],
+ "bands": {"Breakfast": [400, 520], "Lunch": [450, 600], "Snack": [180, 300], "Dinner": [500, 700]},
+ "pairs": [["Lunch", 60, 12], ["Dinner", 60, 12]],
+ "menu": {
+  "S": {
+   "Snack": [["Apple, raw, with skin", 120, 200], ["Cottage cheese, 2% lowfat", 100, 220]]
+  },
+  "A": {
+   "Breakfast": [["Egg, whole, raw", 100, 150, 50], ["Whole wheat bread", 28, 56, 28], ["Strawberries, raw", 100, 150], ["Butter, salted", 0, 10]],
+   "Lunch": [["Chicken breast, raw", 120, 200], ["White rice, cooked", 100, 240], ["Broccoli, raw", 100, 250], ["Olive oil", 5, 15]],
+   "Dinner": [["Cod, Atlantic, cooked", 120, 220], ["Potato, raw", 150, 280], ["Green beans, cooked", 100, 200], ["Olive oil", 5, 15]]
+  },
+  "B": {
+   "Breakfast": [["Oats, dry (raw)", 40, 80], ["Banana, raw", 60, 120], ["Milk, 2% reduced fat", 150, 300], ["Walnuts", 5, 20]],
+   "Lunch": [["Chicken breast, raw", 100, 200], ["Black beans, cooked", 80, 180], ["White rice, cooked", 80, 200], ["Carrots, raw", 50, 100], ["Olive oil", 5, 15]],
+   "Dinner": [["Shrimp, raw", 150, 260], ["Pasta, cooked", 120, 280], ["Asparagus, cooked", 100, 250], ["Olive oil", 5, 15]]
+  }
+ },
+ "min_grams": [["A", "Lunch", 350], ["B", "Dinner", 350]]
+}
